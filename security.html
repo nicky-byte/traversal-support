@@ -33,7 +33,7 @@
   </div>
 
   <h2>Finding your Mac</h2>
-  <p>On your local network, Traversal finds Macs running Traversal Host with Bonjour, using the service type <code>_lightpath._tcp</code>. The Bonjour record carries the Mac's name, a short fingerprint of its public key, the protocol version and a short token made by hashing the Mac's hardware ID (never the ID itself). None of these are secret keys. You can also connect by address, for example over a VPN.</p>
+  <p>On your local network, Traversal finds Macs running Traversal Host with Bonjour, using the service type <code>_lightpath._tcp</code>. The Bonjour record carries the Mac's name, a short fingerprint of its public key, the protocol version and a short token made by hashing the Mac's hardware ID (never the ID itself). None of these are secret keys. You can also connect by address, for example over Tailscale.</p>
 
   <h2>Keys</h2>
   <ul>
@@ -52,7 +52,7 @@
     <li>Each side then proves it has the same keys by sending an encrypted confirmation. A wrong PIN fails here.</li>
   </ol>
   <p>After pairing, the Mac remembers the device's public key and the device remembers the Mac's. Later connections skip the PIN. If a Mac ever presents a different key, the device refuses to connect and asks you to forget the Mac and pair again, so another computer can't pretend to be yours.</p>
-  <p>A new device can only pair from the same local network as the Mac or from a VPN address. From anywhere else, only devices that are already paired can connect.</p>
+  <p>A new device can only pair from the same local network as the Mac or from a Tailscale address. From anywhere else, only devices that are already paired can connect.</p>
   <p>Only one PIN guess is checked per connection attempt. After too many wrong guesses the Mac refuses attempts for a while and makes a new PIN.</p>
 
   <h2>The stream</h2>
@@ -66,7 +66,7 @@
   <ul>
     <li>Anyone who can unlock your iPhone, iPad or Mac can use Traversal on it.</li>
     <li>Traversal shows whatever is on your Mac's screen. Lock your Mac or disconnect when you don't want it shown.</li>
-    <li>A VPN you use to reach your Mac from away has its own security, run by its provider.</li>
+    <li>Tailscale, which you use to reach your Mac from away, has its own security, run by Tailscale Inc.</li>
   </ul>
 
   <p>Found a security problem? Please email <a href="mailto:hushuhashaeboss@gmail.com">hushuhashaeboss@gmail.com</a> with "Security" in the subject.</p>

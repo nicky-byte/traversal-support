@@ -39,7 +39,7 @@
   <p>The apps contain no analytics, advertising, tracking or third-party data collection code. They do not ask for your name, email address, phone number, contacts, photos, location, camera or microphone. We do not operate a server that the apps send anything to, so we do not know who you are, which Macs you use, or what is on their screens.</p>
 
   <h2>3. What travels between your own devices</h2>
-  <p>When your iPhone or iPad is connected to your Mac, these travel directly between the two, over your own network or a VPN you chose, encrypted with keys only those two devices have (see <a href="security.html">how the encryption works</a>):</p>
+  <p>When your iPhone or iPad is connected to your Mac, these travel directly between the two, over your own network or Tailscale, encrypted with keys only those two devices have (see <a href="security.html">how the encryption works</a>):</p>
   <ul>
     <li>the picture of your Mac's screen and its sound;</li>
     <li>your taps, pointer movements, clicks, scrolling and keys;</li>
@@ -79,8 +79,8 @@
   <h3>6.2 Update check (Traversal Host)</h3>
   <!-- CONFIRM: true only once LightpathUpdateFeed is set in the shipped helper. If it stays empty, delete 6.2. -->
   <p>About once a day, Traversal Host downloads a small file from this website to see if a newer version exists. Like any web request, this reveals your Mac's IP address to the website's host (GitHub Pages, run by GitHub). Nothing about you or your devices is sent with it. If there is an update, Traversal Host tells you and links to this website; it never downloads or installs anything itself.</p>
-  <h3>6.3 A VPN you choose</h3>
-  <p>If you use a VPN such as Tailscale to reach your Mac from away, that service is run by its provider under its own privacy policy. Your Traversal traffic stays encrypted between your devices inside it.</p>
+  <h3>6.3 Tailscale</h3>
+  <p>Tailscale, which you use to reach your Mac from away, is run by Tailscale Inc. under its own privacy policy. Your Traversal traffic stays encrypted between your devices inside it.</p>
   <h3>6.4 This website</h3>
   <p>This website is hosted on GitHub Pages. It uses no cookies, analytics or scripts. GitHub may log your IP address when you visit, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
   <h3>6.5 Contacting us</h3>
