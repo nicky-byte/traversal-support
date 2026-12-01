@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traversal: how the encryption works</title>
+<meta name="description" content="How Traversal pairs with your Mac and encrypts the connection between your own devices.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icon.png" alt="" width="32" height="32">Traversal</a>
+    <nav class="top" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="download.html">Mac helper</a>
+      <a href="index.html#help">Help</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>How the encryption works</h1>
+  <p class="meta">For people who want the details. Last updated [DATE].</p>
+
+  <div class="short">
+    <p>Traversal and Traversal Host connect your own devices directly. Everything they send each other (the picture, sound, pointer, keys and clipboard) is encrypted with keys that only those two devices have. There is no account and no server of ours in between.</p>
+  </div>
+
+  <h2>Finding your Mac</h2>
+  <p>On your local network, Traversal finds Macs running Traversal Host with Bonjour, using the service type <code>_lightpath._tcp</code>. The Bonjour record carries the Mac's name, a short fingerprint of its public key, the protocol version and a short token made by hashing the Mac's hardware ID (never the ID itself). None of these are secret keys. You can also connect by address, for example over a VPN.</p>
+
+  <h2>Keys</h2>
+  <ul>
+    <li>Each iPhone or iPad makes its own Curve25519 key pair once and keeps it in the iOS Keychain.</li>
+    <li>Each Mac makes its own Curve25519 key pair once and keeps it in Traversal Host's settings folder, readable only by your Mac user account.</li>
+    <li>All cryptography uses Apple's CryptoKit framework, which is part of iOS and macOS. Traversal does not include its own implementation of any algorithm.</li>
+  </ul>
+
+  <h2>Pairing and connecting</h2>
+  <p>Every connection starts with a handshake over TCP:</p>
+  <ol>
+    <li>The device sends a fresh one-time Curve25519 key, a random value, its long-term public key and its name.</li>
+    <li>The Mac answers with the same from its side, and says whether it needs a PIN.</li>
+    <li>Both sides combine four Curve25519 key agreements (one-time with one-time, one-time with long-term, long-term with one-time, and long-term with long-term). The first time a device pairs, the 6-digit PIN shown on the Mac is mixed in too.</li>
+    <li>From that, HKDF with SHA-256 makes four separate 256-bit keys, one for each direction of the control channel and of the media stream. A SHA-256 hash of the whole handshake is used as the salt, so any change to the handshake gives different keys.</li>
+    <li>Each side then proves it has the same keys by sending an encrypted confirmation. A wrong PIN fails here.</li>
+  </ol>
+  <p>After pairing, the Mac remembers the device's public key and the device remembers the Mac's. Later connections skip the PIN. If a Mac ever presents a different key, the device refuses to connect and asks you to forget the Mac and pair again, so another computer can't pretend to be yours.</p>
+  <p>A new device can only pair from the same local network as the Mac or from a VPN address. From anywhere else, only devices that are already paired can connect.</p>
+  <p>Only one PIN guess is checked per connection attempt. After too many wrong guesses the Mac refuses attempts for a while and makes a new PIN.</p>
+
+  <h2>The stream</h2>
+  <ul>
+    <li>Control messages (input, clipboard, settings) travel over TCP. Video and sound travel over UDP.</li>
+    <li>Every message is encrypted and authenticated with AES-GCM using a 256-bit key and a counter as the nonce. A message that has been changed, or replayed on the control channel, is rejected.</li>
+    <li>Default ports are 47800 (TCP) and 47801 (UDP).</li>
+  </ul>
+
+  <h2>What this does not cover</h2>
+  <ul>
+    <li>Anyone who can unlock your iPhone, iPad or Mac can use Traversal on it.</li>
+    <li>Traversal shows whatever is on your Mac's screen. Lock your Mac or disconnect when you don't want it shown.</li>
+    <li>A VPN you use to reach your Mac from away has its own security, run by its provider.</li>
+  </ul>
+
+  <p>Found a security problem? Please email <a href="mailto:hushuhashaeboss@gmail.com">hushuhashaeboss@gmail.com</a> with "Security" in the subject.</p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="download.html">Traversal Host</a>
+      <a href="security.html">Security</a>
+    </nav>
+    <p>Mac, iPhone and iPad are trademarks of Apple Inc. Traversal is not made by Apple.</p>
+  </div>
+</footer>
+</body>
+</html>

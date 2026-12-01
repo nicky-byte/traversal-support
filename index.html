@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traversal: use your Mac from iPhone and iPad</title>
+<meta name="description" content="Traversal shows your own Mac live on your iPhone and iPad, with keyboard, trackpad, sound and clipboard. Needs the free Traversal Host on the Mac.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icon.png" alt="" width="32" height="32">Traversal</a>
+    <nav class="top" aria-label="Site">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="download.html">Mac helper</a>
+      <a href="#help">Help</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <img class="icon" src="icon.png" alt="Traversal app icon" width="96" height="96">
+    <h1>Your Mac, live on your iPhone and iPad.</h1>
+    <p class="lede">See your own Mac's screen, type, click and hear it from your iPhone or iPad. Traversal connects straight to your Mac. There is no account and no cloud in between.</p>
+    <p>
+      <span class="button" aria-disabled="true">Coming soon to the App Store</span>
+      <a class="button secondary" href="download.html">Get the free Mac helper</a>
+    </p>
+    <p class="small">Traversal needs Traversal Host, a free helper you install on the Mac you want to use. It works when both devices are on the same network, or away from home through a VPN such as Tailscale.</p>
+  </section>
+
+  <h2>What it does</h2>
+  <ul>
+    <li><strong>Your Mac, live.</strong> Home shows each of your Macs as a live picture. Tap it to go full screen. Swipe sideways to switch Macs.</li>
+    <li><strong>Keyboard and trackpad.</strong> A type bar, a Mac keys row with esc, F1 to F12, Command, Option, Control, Shift and arrows, and support for hardware keyboards, mice and trackpads.</li>
+    <li><strong>Touch gestures.</strong> Trackpad mode, two-finger scroll, two-finger tap for right click, and pinch to zoom.</li>
+    <li><strong>Your Mac's Dock.</strong> Open apps from the Mac's Dock or search for any app. Touch and hold an app to quit, minimise or make it full screen.</li>
+    <li><strong>More desktops.</strong> Add extra desktops to your Mac from your device. Each one is its own page.</li>
+    <li><strong>Clipboard both ways.</strong> Copy on your iPhone and paste on the Mac, or the other way round. Text and images.</li>
+    <li><strong>Sound.</strong> Your Mac's sound plays on your iPhone or iPad.</li>
+    <li><strong>Sharp Text.</strong> A full-colour mode for crisp text, on devices that support it.</li>
+    <li><strong>Stays connected.</strong> It reconnects on its own and lowers picture quality to stay responsive on a slow connection.</li>
+    <li><strong>Private.</strong> You pair with a PIN shown on your Mac. Everything between your devices is encrypted. No accounts, no analytics, no ads.</li>
+  </ul>
+
+  <h2>What you need</h2>
+  <div class="card">
+    <ul>
+      <li>An iPhone or iPad with iOS 17 or iPadOS 17 or later.</li>
+      <li>A Mac with macOS 14 Sonoma or later, running the free <a href="download.html">Traversal Host</a>.</li>
+      <li>Both on the same network (for example your home Wi-Fi), or both on the same VPN, such as Tailscale, when you are away.</li>
+    </ul>
+  </div>
+  <!-- CONFIRM before publishing: the built-in demo ships in 1.0 and is reachable without a purchase. -->
+  <p>No Mac nearby? The app includes a demo you can try without one.</p>
+
+  <h2 id="help">Help</h2>
+
+  <details>
+    <summary>How do I set it up?</summary>
+    <div>
+      <p>Install Traversal Host on your Mac, allow Screen Recording and Accessibility, then open Traversal on your iPhone or iPad on the same network, tap your Mac and type the PIN shown on the Mac. The <a href="download.html">Mac helper page</a> has every step.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Traversal can't find my Mac.</summary>
+    <div>
+      <ul>
+        <li>Make sure both devices are on the same network. Guest networks and some office networks keep devices apart.</li>
+        <li>On your iPhone or iPad, open Settings, Privacy &amp; Security, Local Network, and turn on Traversal.</li>
+        <li>Make sure Traversal Host is running on the Mac. Open it from Applications to see its window.</li>
+        <li>Try Connect by Address in Traversal and type the address shown in the Traversal Host window.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>Can I use it away from home?</summary>
+    <div>
+      <p>Yes, through a VPN that puts both devices on one private network, such as Tailscale. Install and sign in to the VPN on the Mac and on your iPhone or iPad, then use Connect by Address with the Mac's VPN address, which Traversal Host shows in its window.</p>
+      <p>Traversal has no relay server of its own, so without a VPN it only works on the same network.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>I see the Mac but can't click or type, or the picture is black.</summary>
+    <div>
+      <p>Traversal Host needs two Mac permissions. Open Traversal Host from Applications: its window shows which one is missing and has an Allow button for each. Screen Recording sends the picture; Accessibility lets your device move the pointer and type. macOS may ask you to quit and reopen Traversal Host after you allow one.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How does pairing work? How do I remove a device?</summary>
+    <div>
+      <p>The first time a device connects, it asks for the 6-digit PIN shown in the Traversal Host window. After that, the two remember each other. To make a new PIN, use the arrow button next to it.</p>
+      <p>To remove a device, open Traversal Host on the Mac and remove it under Paired Devices. On your iPhone or iPad you can also choose Forget This Mac from the ••• menu.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>The clipboard doesn't come across.</summary>
+    <div>
+      <p>Your iPhone or iPad may ask before Traversal reads what you copied. To stop the question, open Settings, Apps, Traversal, Paste from Other Apps, and choose Allow. Clipboard sync works while you are connected.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>My Mac went to sleep and I can't reach it.</summary>
+    <div>
+      <p>A sleeping Mac can't answer. In the Traversal Host window, turn on "Keep Mac awake for remote access" before you leave.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Does anything go through your servers?</summary>
+    <div>
+      <p>No. Traversal connects your device straight to your Mac. We run no server that your screen, sound, typing or clipboard pass through, and we can't see any of it. See the <a href="privacy.html">privacy policy</a> and <a href="security.html">how the encryption works</a>.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Does it work with Windows or Linux?</summary>
+    <div>
+      <p>No. Traversal only connects to a Mac running Traversal Host.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What does it cost? How do I cancel or get a refund?</summary>
+    <div>
+      <p>Traversal Host for the Mac is free. The iPhone and iPad app is unlocked with Traversal Monthly, a subscription that renews each month until you cancel, or Traversal Lifetime, one payment that never renews. Prices are shown in the app before you buy. The demo is free.</p>
+      <p>Cancel Monthly any time in your iPhone or iPad Settings: tap your name, then Subscriptions. Payments go through Apple, so refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>I paid but the app is still locked.</summary>
+    <div>
+      <!-- CONFIRM: where Restore Purchases sits in the 1.0 build. -->
+      <p>Tap Restore Purchases on the purchase screen or in Settings, signed in with the same Apple Account you bought with. If that doesn't work, email us with the date of the purchase.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I remove Traversal Host from my Mac?</summary>
+    <div>
+      <p>Open Traversal Host, turn off "Open at login", then click Quit Traversal Host. Drag it from Applications to the Trash. You can also turn it off under Screen Recording and Accessibility in System Settings, Privacy &amp; Security. Its settings and pairing keys are in <code>~/Library/Application Support/Lightpath</code> and its log is in <code>~/Library/Logs/Lightpath</code>; delete those folders to remove everything.</p>
+    </div>
+  </details>
+
+  <h2>Contact</h2>
+  <p>Email <a href="mailto:hushuhashaeboss@gmail.com">hushuhashaeboss@gmail.com</a>. Please say which iPhone or iPad and which Mac you use, and their system versions. Traversal Host's window has an Open Log button; you can attach that file if we ask for it. It stays on your Mac unless you send it, and it does not contain your PIN, the text you type or what you copy.</p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="download.html">Traversal Host</a>
+      <a href="security.html">Security</a>
+    </nav>
+    <p>Mac, iPhone and iPad are trademarks of Apple Inc. Traversal is not made by Apple.</p>
+  </div>
+</footer>
+</body>
+</html>

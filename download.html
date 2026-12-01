@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traversal Host for Mac: free download</title>
+<meta name="description" content="Traversal Host is the free Mac helper for Traversal. It lets your own iPhone and iPad see and control this Mac.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icon.png" alt="" width="32" height="32">Traversal</a>
+    <nav class="top" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="download.html" aria-current="page">Mac helper</a>
+      <a href="index.html#help">Help</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Traversal Host for Mac</h1>
+  <p class="lede">The free helper that lets your own iPhone and iPad see and control this Mac. Install it on each Mac you want to use.</p>
+
+  <p>
+    <span class="button" aria-disabled="true">Download available at launch</span>
+  </p>
+  <p class="small">Free. Requires macOS 14 Sonoma or later. Signed with an Apple Developer ID and notarized by Apple.</p>
+
+  <div class="short">
+    <p>Traversal Host is free and sells nothing. The iPhone and iPad app, Traversal, comes from the App Store. Traversal Host is not on the Mac App Store because it uses parts of macOS that apps there may not use.</p>
+  </div>
+
+  <h2>Install</h2>
+  <ol class="steps">
+    <li>Open the downloaded file and drag <strong>Traversal Host</strong> into the <strong>Applications</strong> folder.</li>
+    <li>Open Traversal Host from Applications. A small window opens. It has no Dock or menu bar icon; open it again from Applications whenever you want this window back.</li>
+    <li>Allow the two permissions below. Click <strong>Allow</strong> next to each one and turn on Traversal Host in the list that opens. macOS may ask you to quit and reopen it.</li>
+    <li>Leave "Open at login" on if you want your Mac to be reachable after a restart.</li>
+  </ol>
+
+  <h2>The two permissions, and why</h2>
+  <div class="card">
+    <h3>Screen Recording</h3>
+    <p>So this Mac's screen and sound can be sent to your iPhone or iPad. The picture goes only to the devices you paired, encrypted, and is not saved by Traversal Host.</p>
+  </div>
+  <div class="card">
+    <h3>Accessibility</h3>
+    <p>So your iPhone or iPad can move the pointer, click and type on this Mac. Traversal Host only does this for a paired device that is connected.</p>
+  </div>
+  <p class="small">You can turn either one off at any time in System Settings, Privacy &amp; Security. Without them, Traversal Host can't work.</p>
+
+  <h2>Pair your iPhone or iPad</h2>
+  <ol class="steps">
+    <li>Put the Mac and your iPhone or iPad on the same network, for example your home Wi-Fi.</li>
+    <li>Open <strong>Traversal</strong> on your iPhone or iPad. When it asks to find devices on your local network, tap <strong>Allow</strong>.</li>
+    <li>Your Mac appears by name. Tap it.</li>
+    <li>Type the 6-digit <strong>pairing PIN</strong> shown in the Traversal Host window on the Mac. You only do this once per device.</li>
+  </ol>
+  <p class="small">Your Mac not listed? Use Connect by Address in Traversal and type the address shown at the bottom of the Traversal Host window.</p>
+
+  <h2>Away from home</h2>
+  <p>Traversal connects your devices directly and has no relay server. To use your Mac when you are not on the same network, put both devices on the same VPN, such as Tailscale:</p>
+  <ol class="steps">
+    <li>Install the VPN on the Mac and on your iPhone or iPad, and sign in to the same account on both.</li>
+    <li>In Traversal, use Connect by Address with the Mac's VPN address. Traversal Host lists it under Address.</li>
+    <li>Turn on "Keep Mac awake for remote access" in Traversal Host so the Mac doesn't sleep while you are away.</li>
+  </ol>
+  <!-- CONFIRM: the public helper ships the opt-in "Keep Tailscale connected" switch from claude-host-dist (off by default),
+       not the always-on TailscaleKeeper in gemini-improve. If it ships, keep the sentence below; if not, delete it. -->
+  <p class="small">If Tailscale is installed, the Traversal Host window also offers "Keep Tailscale connected". It is off unless you turn it on; when on, Traversal Host turns Tailscale back on if it disconnects.</p>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>Traversal Host has no account and sends nothing to us. It talks only to the devices you paired.</li>
+    <!-- CONFIRM: only true once LightpathUpdateFeed is set in the shipped Info.plist (empty today). -->
+    <li>About once a day it checks this website for a newer version of itself. If there is one, its window says so and links here. It never downloads or installs anything on its own.</li>
+    <li>To see paired devices, make a new PIN or remove a device, open Traversal Host from Applications.</li>
+    <li>To uninstall, see <a href="index.html#help">Help</a>.</li>
+  </ul>
+
+  <p>Questions: <a href="mailto:hushuhashaeboss@gmail.com">hushuhashaeboss@gmail.com</a></p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <nav aria-label="Legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="download.html">Traversal Host</a>
+      <a href="security.html">Security</a>
+    </nav>
+    <p>Mac, iPhone and iPad are trademarks of Apple Inc. Traversal is not made by Apple.</p>
+  </div>
+</footer>
+</body>
+</html>
