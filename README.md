@@ -2,7 +2,7 @@
 
 **Website: [usetraversal.app](https://usetraversal.app/)**
 
-Traversal is a remote desktop app for controlling your own Mac from an iPhone or iPad. You see your Mac's real screen live, with its keyboard, trackpad and sound. You pair once with a PIN shown on the Mac. After that, Traversal connects straight to your Mac: no account, no relay server, no analytics.
+Traversal is a remote desktop app for controlling your own Mac from an iPhone or iPad. You see your Mac's real screen live, with its keyboard, trackpad and sound. You pair once by scanning a code shown on the Mac. After that, Traversal connects straight to your Mac: no account, no relay server, no tracking.
 
 This repository holds the help pages, privacy policy, terms and the free Mac helper download, published at [nicky-byte.github.io/traversal-support](https://nicky-byte.github.io/traversal-support/).
 

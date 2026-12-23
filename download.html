@@ -31,13 +31,21 @@
   <p class="lede">The free helper that lets your own iPhone and iPad see and control this Mac. Install it on each Mac you want to use.</p>
 
   <p>
-    <a class="button" href="https://github.com/nicky-byte/traversal-support/releases/download/host-1.0.1/Traversal-Host-1.0.1.dmg">Download Traversal Host</a>
+    <a class="button" href="https://usetraversal.app/downloads/Traversal-Host-1.0.2.dmg">Download Traversal Host</a>
   </p>
-  <p class="small">Version 1.0.1, 3.4 MB. Free. Requires macOS 14 Sonoma or later. Signed with an Apple Developer ID and notarized by Apple.<br>SHA-256: <code>03e3014f5ebd6fc20c66da5c4b95e49d4b70eac4662c25ee03993d3dc3364ec4</code></p>
+  <p class="small">Version 1.0.2, 5.5 MB. Free. Requires macOS 14 Sonoma or later. Signed with an Apple Developer ID and notarized by Apple.<br>SHA-256: <code>39f41887a24dc85fd2fc9f9054aa768e47623e926b5b282b29a8e108ddc1396c</code></p>
 
   <div class="short">
     <p>Traversal Host is free and sells nothing. The iPhone and iPad app, Traversal, comes from the App Store. Traversal Host is not on the Mac App Store because it uses parts of macOS that apps there may not use.</p>
   </div>
+
+  <h2>Already have an older version?</h2>
+  <ol class="steps">
+    <li>Quit Traversal Host on the Mac.</li>
+    <li>Open the new file, drag <strong>Traversal Host</strong> into <strong>Applications</strong> and choose <strong>Replace</strong>.</li>
+    <li>Open it again from Applications. Your paired devices stay paired. If the window shows a missing permission, click <strong>Allow</strong> next to it.</li>
+  </ol>
+  <p class="small">From version 1.0.2 on, Traversal Host can install new versions by itself.</p>
 
   <h2>Install</h2>
   <ol class="steps">
@@ -62,10 +70,9 @@
   <ol class="steps">
     <li>Put the Mac and your iPhone or iPad on the same network, for example your home Wi-Fi.</li>
     <li>Open <strong>Traversal</strong> on your iPhone or iPad. When it asks to find devices on your local network, tap <strong>Allow</strong>.</li>
-    <li>Your Mac appears by name. Tap it.</li>
-    <li>Type the 6-digit <strong>pairing PIN</strong> shown in the Traversal Host window on the Mac. You only do this once per device.</li>
+    <li>Scan the <strong>pairing code</strong> shown in the Traversal Host window on the Mac. You only do this once per device.</li>
   </ol>
-  <p class="small">Your Mac not listed? Use Connect by Address in Traversal and type the address shown at the bottom of the Traversal Host window.</p>
+  <p class="small">Can't scan the code? Tap your Mac by name and type the 6-digit PIN from the same window. Your Mac not listed? Use Connect by Address in Traversal and type the address shown at the bottom of the Traversal Host window.</p>
 
   <h2>Away from home</h2>
   <p>Traversal connects your devices directly and has no relay server. To use your Mac when you are not on the same network, use Tailscale (free for personal use):</p>
@@ -81,9 +88,8 @@
   <h2>Good to know</h2>
   <ul>
     <li>Traversal Host has no account and sends nothing to us. It talks only to the devices you paired.</li>
-    <!-- CONFIRM: only true once LightpathUpdateFeed is set in the shipped Info.plist (empty today). -->
-    <li>About once a day it checks this website for a newer version of itself. If there is one, its window says so and links here. It never downloads or installs anything on its own.</li>
-    <li>To see paired devices, make a new PIN or remove a device, open Traversal Host from Applications.</li>
+    <li>About once a day it checks usetraversal.app for a newer version of itself. A new version is checked against its checksum and installed when no device is connected. You can turn off "Update automatically" in its window.</li>
+    <li>To see paired devices, make a new code or remove a device, open Traversal Host from Applications.</li>
     <li>To uninstall, see <a href="index.html#help">Help</a>.</li>
   </ul>
 
